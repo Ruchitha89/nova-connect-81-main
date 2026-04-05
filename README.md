@@ -28,6 +28,6 @@ Code snippet VITE_GEMINI_API_KEY=your_key_here DATABASE_URL=your_db_url Run the 
 
 Bash npm run dev The app will be available at http://localhost:5173.
 
-👥 Contributors Ruchitha.H.J - Computer Science & Engineering Student
+👥 Contributors Ruchitha.H.J - Computer Science & Engineering Student AND Nandana Vijesh - Information Science & Engineering Student https://github.com/nandanavijesh
 
 Team Alpha Nova
